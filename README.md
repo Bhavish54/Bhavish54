@@ -22,7 +22,7 @@ I'm a **BSc IT student** who loves turning ideas into code and learning somethin
 * 🌱 Constantly learning and improving my coding skills
 * 🛠️ I learn best by **building real projects**
 * 🧩 Love solving problems and figuring out how things work
-* 🎯 Goal: Become a **skilled software developer**
+* 🎯 Goal: Become a **skilled developer**
 * ⚡ Fun fact: My favorite debugging strategy is *"why does this work?"* 😭
 
 ---
